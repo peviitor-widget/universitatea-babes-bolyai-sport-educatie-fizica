@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "url": "https://18gym.ro/cariere/#antrenor-personal",
+    "title": "Antrenor personal",
+    "company": "EIGHTEENGYM SRL",
+    "location": [
+      "Alba Iulia",
+      "Arad",
+      "Bacău",
+      "Baia Mare",
+      "Bistrița",
+      "Brașov",
+      "București",
+      "Cluj-Napoca",
+      "Câmpia Turzii",
+      "Constanța",
+      "Luduș",
+      "Mediaș",
+      "Piatra Neamț",
+      "Satu-Mare",
+      "Târgu Mureș",
+      "Turda",
+      "Iași",
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:54:29.982Z",
+    "status": "activ",
+    "tags": [
+      "antrenament sportiv",
+      "pregătire fizică"
+    ],
+    "matchPercentage": 85,
+    "reason": "Antrenor personal aplică direct planificarea și conducerea antrenamentului, la nivel entry/junior."
+  }
+]
